@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Autoavaliação de Autossabotagem</title>
-    <meta name="description" content="Questionário de 50 perguntas em 9 áreas, baseado em evidências científicas, para identificar padrões de autossabotagem. Roda 100% no seu navegador.">
+    <meta name="description" content="Questionário de 50 perguntas em 9 áreas para refletir sobre padrões de autossabotagem, com as fontes da literatura citadas. Não é instrumento validado nem diagnóstico. Roda 100% no seu navegador.">
     <meta property="og:title" content="Autoavaliação de Autossabotagem">
-    <meta property="og:description" content="Questionário de 50 perguntas em 9 áreas, baseado em evidências científicas, para identificar padrões de autossabotagem. Roda 100% no seu navegador.">
+    <meta property="og:description" content="Questionário de 50 perguntas em 9 áreas para refletir sobre padrões de autossabotagem, com as fontes da literatura citadas. Não é instrumento validado nem diagnóstico. Roda 100% no seu navegador.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://lucasdoreac.github.io/autoavaliacao-autossabotagem/">
     <meta property="og:locale" content="pt_BR">
@@ -17,6 +17,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>.ressalva{border-left:3px solid #e55c30;padding:8px 0 8px 12px;margin-top:10px;font-size:.94em;opacity:.92}</style>
 </head>
 <body>
     <header>
@@ -28,21 +29,38 @@
     <main class="container">
         <!-- Seção de introdução -->
         <section id="intro" class="card">
-            <h2>Bem-vindo à Autoavaliação Científica de Autossabotagem</h2>
+            <h2>Autoavaliação de padrões de autossabotagem</h2>
             <p class="description">
                 Este questionário abrangente ajuda a identificar em que medida você pode estar sabotando a si mesmo em diversas áreas da vida. Autossabotagem ocorre quando nossas ações ou pensamentos minam nosso próprio progresso e sucesso. Frequentemente, é motivada por medos ou crenças internas negativas que nos levam a procrastinar, duvidar de nós mesmos ou adotar hábitos nocivos. Pesquisas mostram que esses comportamentos podem afetar todas as esferas da vida – carreira, relacionamentos, saúde e bem-estar.
             </p>
             
             <div class="scientific-basis">
-                <h3><i class="fas fa-flask"></i> Base Científica</h3>
+                <h3><i class="fas fa-flask"></i> Em que isto se apoia — e o que ele não é</h3>
                 <p>
-                    As perguntas a seguir foram elaboradas com base em métodos validados em pesquisas recentes, cobrindo fatores-chave ligados ao sucesso pessoal. Cada seção do questionário corresponde a um domínio crítico identificado pela psicologia do sucesso e do desenvolvimento pessoal.
+                    Este questionário <strong>não é um instrumento psicométrico validado</strong>, não foi testado
+                    quanto a confiabilidade ou validade, e <strong>não serve para diagnóstico</strong>. O
+                    agrupamento em nove áreas, a pontuação e os pontos de corte são organização própria deste
+                    projeto, não uma escala publicada.
+                </p>
+                <p>
+                    O que existe de sério aqui é a origem dos temas: cada área foi montada a partir de construtos
+                    que a psicologia estuda há décadas, listados com as fontes ao final. Na literatura, o nome
+                    técnico do que chamamos de autossabotagem é <strong>autoimpedimento</strong>
+                    (<em>self-handicapping</em>) — criar antecipadamente um obstáculo que permita atribuir um
+                    eventual fracasso a ele, e não à própria capacidade. O conceito foi descrito por
+                    <strong>Berglas e Jones em 1978</strong>, e existem escalas de traço para medi-lo, como a de
+                    Rhodewalt (1990).
+                </p>
+                <p>
+                    Use o resultado como ponto de partida para reflexão — nunca como veredito sobre você. Se algo
+                    aqui ressoar de forma dolorosa, procure um profissional de saúde mental.
                 </p>
                 <button id="toggle-science" class="btn-tertiary">Ver base científica detalhada <i class="fas fa-chevron-down"></i></button>
                 <div id="science-details" class="hidden">
                     <div class="science-item">
                         <h4>Mentalidade e Crenças Limitantes</h4>
-                        <p>Crenças internas têm grande impacto. Crenças limitantes (como "não sou capaz disso") podem paralisar nosso progresso, tornando-se profecias que barram nossos sonhos. Afirmativas inspiradas no conceito de mindset de Carol Dweck e em terapias cognitivas que identificam pensamentos autoderrotistas.</p>
+                        <p>Crenças internas sobre a própria capacidade influenciam o que a pessoa tenta e o que evita tentar. As afirmativas se inspiram no conceito de <em>mindset</em> de Carol Dweck e nas terapias cognitivas que identificam pensamentos autoderrotistas. Aqui também entra a <strong>síndrome do impostor</strong>, descrita por Clance e Imes em 1978 e medida pela escala CIPS, a mais usada na área — com boa consistência interna, embora a revisão sistemática de Mak, Kleitman e Abbott (2019) registre que a dimensionalidade do construto segue em aberto.</p>
+                        <p class="ressalva"><strong>Ressalva honesta:</strong> a teoria do <em>mindset</em> de crescimento é muito mais popular do que sólida. Duas metanálises de Sisk e colegas (2018) encontraram correlação de cerca de 0,10 com desempenho — algo perto de 1% da variação — e uma revisão de 122 estudos por Macnamara e Burgoyne (2023) concluiu que os efeitos aparentes se devem em boa parte a falhas de desenho e viés de publicação. O debate segue aberto: Tipton e colegas (2023) contestam essa leitura e sustentam que, com métodos melhores de heterogeneidade, aparece efeito real em grupos específicos, como estudantes em situação de risco. Ou seja — nem lei natural, nem nada. Trate esta seção como convite a olhar suas crenças.</p>
                     </div>
                     <div class="science-item">
                         <h4>Hábitos e Autodisciplina</h4>
@@ -66,7 +84,20 @@
                     </div>
                     <div class="science-item">
                         <h4>Gestão do Tempo e Produtividade</h4>
-                        <p>O mau gerenciamento do tempo é uma forma comum de autossabotagem. Uma meta-análise confirma que boa gestão do tempo está moderadamente ligada a melhor desempenho no trabalho, notas acadêmicas mais altas e maior bem-estar – enquanto a procrastinação crônica eleva estresse e prejudica resultados. As perguntas foram elaboradas com base em escalas de procrastinação e produtividade pessoal.</p>
+                        <p>O mau gerenciamento do tempo é uma forma comum de autossabotagem. Esta é a área com lastro mais firme do questionário: a metanálise de Piers Steel (2007), que reuniu centenas de estudos, identificou como preditores fortes e consistentes da procrastinação a <strong>aversão à tarefa</strong>, a <strong>distância até o prazo</strong>, a <strong>autoeficácia</strong>, a <strong>impulsividade</strong> e a <strong>conscienciosidade</strong>. Curiosamente, neuroticismo e busca de sensações mostraram ligação apenas fraca. As perguntas se apoiam nesses fatores.</p>
+                    </div>
+
+                    <div class="science-item">
+                        <h4>Fontes</h4>
+                        <ul>
+                            <li>Berglas, S., &amp; Jones, E. E. (1978). Drug choice as a self-handicapping strategy in response to noncontingent success. <em>Journal of Personality and Social Psychology</em>. <a href="https://pubmed.ncbi.nlm.nih.gov/650387/" target="_blank" rel="noopener">PubMed</a></li>
+                            <li>Clance, P. R., &amp; Imes, S. A. (1978). The impostor phenomenon in high achieving women: dynamics and therapeutic intervention. <em>Psychotherapy: Theory, Research &amp; Practice</em>.</li>
+                            <li>Mak, K. K. L., Kleitman, S., &amp; Abbott, M. J. (2019). Impostor Phenomenon Measurement Scales: A Systematic Review. <em>Frontiers in Psychology</em>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6463809" target="_blank" rel="noopener">PMC</a></li>
+                            <li>Steel, P. (2007). The nature of procrastination: a meta-analytic and theoretical review of quintessential self-regulatory failure. <em>Psychological Bulletin</em>, 133(1), 65–94. <a href="https://doi.org/10.1037/0033-2909.133.1.65" target="_blank" rel="noopener">PubMed</a></li>
+                            <li>Sisk, V. F., Burgoyne, A. P., Sun, J., Butler, J. L., &amp; Macnamara, B. N. (2018). To what extent and under which circumstances are growth mind-sets important to academic achievement? Two meta-analyses. <em>Psychological Science</em>. <a href="https://pubmed.ncbi.nlm.nih.gov/29505339/" target="_blank" rel="noopener">PubMed</a></li>
+                            <li>Macnamara, B. N., &amp; Burgoyne, A. P. (2023). Do growth mindset interventions impact students' academic achievement? A systematic review and meta-analysis with recommendations for best practices. <em>Psychological Bulletin</em>, 149(3–4). (Revisão de 122 estudos.)</li>
+                            <li>Tipton, E., Bryan, C., Murray, J., McDaniel, M., Schneider, B., &amp; Yeager, D. S. (2023). Comentário crítico a Macnamara &amp; Burgoyne (2023) e Burnette et al. (2023). <em>Psychological Bulletin</em>. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10495100/" target="_blank" rel="noopener">PMC</a></li>
+                        </ul>
                     </div>
                     <div class="science-item">
                         <h4>Saúde Física e Bem-Estar</h4>
@@ -205,7 +236,7 @@
 
     <footer>
         <div class="container">
-            <p>Questionário de Autoavaliação de Autossabotagem baseado em evidências científicas</p>
+            <p>Questionário de autoavaliação de autossabotagem — ferramenta de reflexão, não instrumento diagnóstico. Fontes citadas na página.</p>
             <p>Os resultados são armazenados apenas localmente no seu navegador e não são compartilhados</p>
         </div>
     </footer>
