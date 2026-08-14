@@ -11,7 +11,7 @@ const categories = [
         interpretation: {
             low: 'Você demonstra uma mentalidade positiva, com poucas crenças limitantes. Isso é um grande diferencial para seu sucesso.',
             medium: 'Você tem algumas crenças limitantes que ocasionalmente podem estar impedindo seu progresso.',
-            high: 'Suas crenças e pensamentos negativos são uma grande barreira para seu sucesso. Esta área merece atenção prioritária.'
+            high: 'Você marcou forte presença de crenças duras sobre si mesmo. Vale saber: crença assim raramente nasce sozinha — costuma ser aprendida, em geral por repetição de cobrança. Esta é uma área que se beneficia muito de acompanhamento profissional.'
         }
     },
     {
@@ -24,8 +24,8 @@ const categories = [
         highThreshold: 23,
         interpretation: {
             low: 'Você mantém hábitos positivos e demonstra boa autodisciplina, o que contribui significativamente para seu sucesso.',
-            medium: 'Você tem alguns hábitos que podem estar prejudicando seu progresso. Melhorias na consistência e autodisciplina seriam benéficas.',
-            high: 'Seus hábitos diários e falta de autodisciplina estão sabotando significativamente seu potencial de sucesso.'
+            medium: 'Alguns hábitos aparecem inconsistentes. Se a inconsistência for antiga e resistente a todo método que você já tentou, considere que pode não ser questão de esforço.',
+            high: 'Você relata muita dificuldade em manter rotina e iniciar tarefas. Isso costuma ser lido como falta de disciplina, mas dificuldade persistente de iniciação e organização também é sinal de diferença de função executiva — que não se resolve com força de vontade. Vale investigar em vez de se cobrar.'
         }
     },
     {
@@ -39,7 +39,7 @@ const categories = [
         interpretation: {
             low: 'Você demonstra boa inteligência emocional e resiliência, o que te ajuda a lidar bem com desafios e contratempos.',
             medium: 'Você tem algumas dificuldades para gerenciar emoções ou se recuperar de fracassos, o que pode estar limitando seu progresso em situações desafiadoras.',
-            high: 'Sua dificuldade em gerenciar emoções e baixa resiliência são barreiras significativas para seu sucesso, especialmente em ambientes desafiadores.'
+            high: 'Você relata muita dificuldade em regular emoções e se recuperar de contratempos. Isso pesa — e também aparece com frequência em quadros de exaustão prolongada e em pessoas neurodivergentes. Não é fragilidade de caráter.'
         }
     },
     {
@@ -52,8 +52,8 @@ const categories = [
         highThreshold: 19,
         interpretation: {
             low: 'Você demonstra boa capacidade de adaptação e valoriza o aprendizado contínuo, o que é essencial no mundo atual em constante mudança.',
-            medium: 'Você mostra alguma resistência a mudanças ou nem sempre busca ativamente novos conhecimentos, o que pode limitar suas oportunidades.',
-            high: 'Sua dificuldade para se adaptar a mudanças e relutância em aprender coisas novas estão comprometendo seriamente seu crescimento pessoal e profissional.'
+            medium: 'Mudanças aparecem como algo que custa energia para você — o que é comum, e não necessariamente um problema a corrigir.',
+            high: 'Mudança e imprevisto aparecem como muito custosos para você. Vale considerar que necessidade de previsibilidade não é teimosia: para muita gente é uma característica de funcionamento, e o caminho costuma ser adaptar o ambiente, não forçar a si mesmo.'
         }
     },
     {
@@ -67,7 +67,7 @@ const categories = [
         interpretation: {
             low: 'Você possui boas capacidades de tomada de decisão e resolução de problemas, o que te ajuda a navegar eficientemente por desafios.',
             medium: 'Você enfrenta algumas dificuldades ao tomar decisões ou resolver problemas complexos, o que pode estar te atrasando em momentos críticos.',
-            high: 'Seus processos de tomada de decisão e abordagem de problemas estão significativamente comprometidos, levando a escolhas ruins ou paralisia.'
+            high: 'Decidir aparece como muito difícil ou paralisante para você. Paralisia diante de decisão tem várias origens possíveis — sobrecarga, ansiedade, dificuldade de função executiva — e cada uma pede um caminho diferente.'
         }
     },
     {
@@ -81,7 +81,7 @@ const categories = [
         interpretation: {
             low: 'Você mantém relacionamentos saudáveis e possui boas habilidades sociais, o que amplia suas oportunidades e rede de apoio.',
             medium: 'Você tem algumas dificuldades em relacionamentos ou habilidades sociais que podem estar limitando suas conexões e oportunidades.',
-            high: 'Suas dificuldades significativas em relacionamentos e habilidades sociais estão comprometendo seu sucesso e bem-estar.'
+            high: 'Interação social aparece como área de muito desgaste para você. Vale considerar o custo de energia envolvido: para pessoas neurodivergentes, sustentar convívio social pode consumir recurso que não sobra para o resto — e isso não é falha de habilidade.'
         }
     },
     {
@@ -95,7 +95,7 @@ const categories = [
         interpretation: {
             low: 'Você gerencia bem seu tempo e demonstra boa produtividade, o que maximiza seu potencial de realização.',
             medium: 'Você enfrenta alguns desafios na gestão do tempo e produtividade que podem estar limitando o que consegue realizar.',
-            high: 'Sua dificuldade significativa em gerenciar o tempo e manter produtividade está comprometendo seriamente sua capacidade de alcançar objetivos.'
+            high: 'Tempo e produtividade aparecem como área de muita dificuldade. Antes de concluir que falta método: dificuldade persistente com prazo, estimativa de tempo e início de tarefa é um dos sinais mais comuns de diferença de função executiva.'
         }
     },
     {
@@ -108,8 +108,8 @@ const categories = [
         highThreshold: 19,
         interpretation: {
             low: 'Você mantém bons hábitos de saúde e bem-estar, o que sustenta sua energia e capacidade de perseguir objetivos.',
-            medium: 'Você negligencia alguns aspectos de sua saúde e bem-estar, o que pode comprometer sua energia e desempenho a longo prazo.',
-            high: 'Seu descuido significativo com saúde e bem-estar está comprometendo sua energia, foco e capacidade de alcançar objetivos.'
+            medium: 'Alguns aspectos de saúde e autocuidado aparecem descobertos, o que tende a cobrar em energia ao longo do tempo.',
+            high: 'Cuidados básicos de saúde aparecem bastante descobertos. Vale saber que não perceber fome, sede, cansaço ou dor a tempo pode ser diferença de interocepção, não desleixo — e que sono e alimentação desregulados também são efeito de exaustão, não só causa.'
         }
     },
     {
@@ -123,7 +123,7 @@ const categories = [
         interpretation: {
             low: 'Você demonstra boa autoconsciência e capacidade de enxergar a realidade sem filtros, o que contribui para decisões mais acertadas.',
             medium: 'Você tem alguns pontos cegos em sua autopercepção ou na forma como vê a realidade, o que pode levar a decisões subótimas.',
-            high: 'Sua dificuldade significativa em reconhecer seus vieses e enxergar a realidade está comprometendo seriamente sua capacidade de tomar boas decisões.'
+            high: 'Você indicou pouca familiaridade em examinar os próprios pontos cegos. Isso é comum e treinável — e, diga-se, ninguém enxerga os próprios vieses sozinho; é para isso que servem terapia, supervisão e gente de confiança.'
         }
     }
 ];
