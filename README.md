@@ -2,7 +2,9 @@
 
 [![Acesse o Questionário](https://img.shields.io/badge/Acessar-Questionário-4a6fa5)](https://lucasdoreac.github.io/autoavaliacao-autossabotagem/)
 
-Uma ferramenta completa baseada em evidências científicas para identificar comportamentos, pensamentos e hábitos que podem estar limitando seu sucesso.
+Uma ferramenta de reflexão sobre comportamentos, pensamentos e hábitos que podem estar limitando você.
+
+> **O que isto não é:** não é instrumento psicométrico validado, não foi testado quanto a confiabilidade ou validade, e não serve para diagnóstico. As nove áreas, a pontuação e os pontos de corte são organização própria deste projeto. Os temas vêm de construtos estudados pela psicologia, com as fontes citadas abaixo.
 
 ## Sobre o Questionário
 
@@ -11,7 +13,7 @@ Este questionário abrangente ajuda a identificar em que medida você pode estar
 ### Características:
 
 - 50 perguntas cuidadosamente elaboradas
-- 9 áreas de avaliação baseadas em pesquisas
+- 9 áreas de avaliação, cada uma partindo de construtos da literatura (fontes citadas)
 - Resultados visuais com gráficos
 - Recomendações personalizadas
 - Salvamento automático de progresso
@@ -20,7 +22,9 @@ Este questionário abrangente ajuda a identificar em que medida você pode estar
 
 ## Base Científica
 
-As perguntas foram elaboradas com base em métodos validados em pesquisas recentes, cobrindo fatores-chave ligados ao sucesso pessoal. Cada seção do questionário corresponde a um domínio crítico identificado pela psicologia do sucesso e do desenvolvimento pessoal:
+Na literatura, o nome técnico do que chamamos de autossabotagem é **autoimpedimento** (*self-handicapping*): criar antecipadamente um obstáculo que permita atribuir um eventual fracasso a ele, e não à própria capacidade. O conceito foi descrito por **Berglas e Jones (1978)**, e há escalas de traço para medi-lo, como a de Rhodewalt (1990).
+
+Cada seção parte de um construto estudado — o que **não** significa que este questionário seja uma versão validada desses instrumentos:
 
 ### Áreas Avaliadas
 
@@ -102,4 +106,15 @@ Este questionário é uma ferramenta de autoconscientização, não um instrumen
 
 ---
 
-Desenvolvido com base em princípios científicos e evidências da psicologia moderna. Criado para ajudar pessoas a identificar e superar comportamentos limitantes.
+Criado para ajudar pessoas a olhar para os próprios padrões. Ferramenta de reflexão, não diagnóstico — se algo aqui ressoar de forma dolorosa, procure um profissional de saúde mental.
+## Fontes
+
+- Berglas, S., & Jones, E. E. (1978). Drug choice as a self-handicapping strategy in response to noncontingent success. *Journal of Personality and Social Psychology*. [PubMed](https://pubmed.ncbi.nlm.nih.gov/650387/)
+- Clance, P. R., & Imes, S. A. (1978). The impostor phenomenon in high achieving women: dynamics and therapeutic intervention. *Psychotherapy: Theory, Research & Practice*.
+- Mak, K. K. L., Kleitman, S., & Abbott, M. J. (2019). Impostor Phenomenon Measurement Scales: A Systematic Review. *Frontiers in Psychology*. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6463809)
+- Steel, P. (2007). The nature of procrastination. *Psychological Bulletin*, 133(1), 65–94. [PubMed](https://doi.org/10.1037/0033-2909.133.1.65)
+- Sisk, V. F. et al. (2018). Two meta-analyses on growth mind-sets and academic achievement. *Psychological Science*. [PubMed](https://pubmed.ncbi.nlm.nih.gov/29505339/)
+- Macnamara, B. N., & Burgoyne, A. P. (2023). Do growth mindset interventions impact students' academic achievement? *Psychological Bulletin*, 149(3–4). (Revisão de 122 estudos.)
+- Tipton, E., Bryan, C., Murray, J., McDaniel, M., Schneider, B., & Yeager, D. S. (2023). Comentário crítico a Macnamara & Burgoyne (2023) e Burnette et al. (2023). *Psychological Bulletin*. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10495100/)
+
+**Sobre o mindset de crescimento:** é a base mais contestada deste questionário. Sisk et al. (2018) encontraram correlação de ~0,10 com desempenho (perto de 1% da variação), e Macnamara & Burgoyne (2023) concluíram que os efeitos aparentes se devem em boa parte a falhas de desenho e viés de publicação. O debate segue aberto: Tipton et al. (2023) contestam essa leitura e sustentam que, com métodos melhores de heterogeneidade, aparece efeito real em grupos específicos, como estudantes em situação de risco.
