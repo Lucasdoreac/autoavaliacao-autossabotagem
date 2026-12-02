@@ -288,13 +288,13 @@ document.addEventListener('DOMContentLoaded', function() {
     function getOverallInterpretation(totalScore) {
         // Pontuação máxima possível: 250 (50 perguntas * 5 pontos)
         if (totalScore <= 75) {
-            return "Parabéns! Você demonstra poucos comportamentos de autossabotagem. Continue cultivando hábitos e mentalidades positivas.";
+            return "Você marcou poucas das dificuldades descritas. As áreas abaixo mostram onde há mais e onde há menos.";
         } else if (totalScore <= 125) {
-            return "Você exibe níveis moderados de autossabotagem. Há espaço para melhorias em algumas áreas específicas, mas você já tem boas práticas em outras.";
+            return "Você marcou algumas das dificuldades descritas, mais em umas áreas do que em outras. As áreas com pontuação mais alta aparecem primeiro nas sugestões.";
         } else if (totalScore <= 175) {
-            return "Você demonstra vários padrões de autossabotagem que estão limitando significativamente seu potencial. Concentre-se nas áreas mais problemáticas primeiro.";
+            return "Você marcou várias das dificuldades descritas. Escolha uma área para começar; tentar mudar tudo ao mesmo tempo costuma não funcionar.";
         } else {
-            return "Seus níveis de autossabotagem são muito altos e estão seriamente comprometendo suas chances de sucesso. Considere buscar ajuda profissional para quebrar esses padrões.";
+            return "Você marcou muitas das dificuldades descritas, em várias áreas. Isso pesa. Conversar com um profissional de saúde mental pode ajudar a entender de onde vêm e o que fazer primeiro.";
         }
     }
     
@@ -305,7 +305,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const chartData = {
             labels: categories.map(cat => cat.name),
             datasets: [{
-                label: 'Nível de Autossabotagem',
+                label: 'Média da área (1 a 5)',
                 data: categories.map(cat => categoryScores[cat.id].average.toFixed(1)),
                 backgroundColor: categories.map(cat => cat.color + '80'), // Add transparency
                 borderColor: categories.map(cat => cat.color),
@@ -369,7 +369,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const category = categoryData.category;
             const average = categoryData.average;
             
-            // Determinar o nível de autossabotagem
+            // Determinar o nível da área
             let level, levelClass;
             if (average * categoryData.count <= category.lowThreshold) {
                 level = 'Baixa';
@@ -401,7 +401,7 @@ document.addEventListener('DOMContentLoaded', function() {
             categoryResult.innerHTML = `
                 <div class="category-header">
                     <h4 class="category-title">${category.name}</h4>
-                    <span class="category-score ${levelClass}">Autossabotagem ${level} (${average.toFixed(1)})</span>
+                    <span class="category-score ${levelClass}">Dificuldade ${level} (${average.toFixed(1)})</span>
                 </div>
                 <p class="category-description">${category.description}</p>
                 <div class="category-bar">
@@ -419,7 +419,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const recommendationsContainer = document.getElementById('recommendations-list');
         recommendationsContainer.innerHTML = '';
         
-        // Obter as 3 categorias com maior autossabotagem
+        // Obter as 3 categorias com a média mais alta
         const topCategories = Object.values(categoryScores)
             .sort((a, b) => b.average - a.average)
             .slice(0, 3);
@@ -485,7 +485,7 @@ document.addEventListener('DOMContentLoaded', function() {
         
         // Configurar título
         doc.setFontSize(20);
-        doc.text('Resultados da Autoavaliação de Autossabotagem', 10, 15);
+        doc.text('Resultados: O que atrapalha os seus planos', 10, 15);
         
         doc.setFontSize(12);
         doc.setFont(undefined, 'normal');
@@ -584,12 +584,12 @@ document.addEventListener('DOMContentLoaded', function() {
         }
         
         doc.setFontSize(12);
-        doc.text('Este relatório foi gerado com base em suas respostas ao Questionário de Autoavaliação de Autossabotagem.', 10, yPosition);
+        doc.text('Este relatório foi gerado com base nas suas respostas ao questionário O que atrapalha os seus planos.', 10, yPosition);
         yPosition += 7;
-        doc.text('Use-o como ponto de partida para identificar e modificar comportamentos limitantes.', 10, yPosition);
+        doc.text('Use-o como ponto de partida para reflexão, não como diagnóstico.', 10, yPosition);
         
         // Salvar o PDF
-        doc.save('Autoavaliacao_Autossabotagem.pdf');
+        doc.save('O_que_atrapalha_os_seus_planos.pdf');
     }
     
     // Seta do botão da base científica (gira por CSS conforme aria-expanded)
