@@ -11,18 +11,17 @@
     <meta property="og:url" content="https://lucasdoreac.github.io/autoavaliacao-autossabotagem/">
     <meta property="og:locale" content="pt_BR">
     <meta name="twitter:card" content="summary">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <meta name="color-scheme" content="light dark">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap">
+    <link rel="stylesheet" href="styles.css">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-<style>.ressalva{border-left:3px solid #e55c30;padding:8px 0 8px 12px;margin-top:10px;font-size:.94em;opacity:.92}</style>
 </head>
 <body>
     <header>
         <div class="container">
-            <h1>Autoavaliação de Autossabotagem <span class="flag">🚩</span></h1>
+            <h1><span class="titulo">Autoavaliação de Autossabotagem</span><span class="flag" aria-hidden="true"><svg viewBox="0 0 20 25" fill="currentColor"><rect x="1" y="0" width="2.4" height="25" rx="1"/><path d="M3.4 1.5h14.6l-3.6 5.2 3.6 5.2H3.4z"/></svg></span></h1>
         </div>
     </header>
 
@@ -35,7 +34,7 @@
             </p>
             
             <div class="scientific-basis">
-                <h3><i class="fas fa-flask"></i> Em que isto se apoia — e o que ele não é</h3>
+                <h3>Em que isto se apoia — e o que ele não é</h3>
                 <p>
                     Este questionário <strong>não é um instrumento psicométrico validado</strong>, não foi testado
                     quanto a confiabilidade ou validade, e <strong>não serve para diagnóstico</strong>. O
@@ -64,7 +63,7 @@
                     <a href="https://lucasdoreac.github.io/neurodivergencia-diagnostico-tardio/">manual sobre
                     diagnóstico na vida adulta</a> antes de concluir qualquer coisa sobre si mesmo.
                 </p>
-                <button id="toggle-science" class="btn-tertiary">Ver base científica detalhada <i class="fas fa-chevron-down"></i></button>
+                <button type="button" id="toggle-science" class="btn-tertiary" aria-expanded="false" aria-controls="science-details">Ver base científica detalhada <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6l5 5 5-5"/></svg></button>
                 <div id="science-details" class="hidden">
                     <div class="science-item">
                         <h4>Mentalidade e Crenças Limitantes</h4>
@@ -120,7 +119,7 @@
             </div>
 
             <div class="instructions">
-                <h3><i class="fas fa-info-circle"></i> Instruções</h3>
+                <h3>Instruções</h3>
                 <p>Para cada afirmação, atribua uma nota de 1 a 5 de acordo com o quanto ela descreve seu comportamento ou pensamento habitual.</p>
                 <div class="scale-explanation">
                     <div class="scale-item">
@@ -148,12 +147,12 @@
             </div>
 
             <div class="action-wrapper">
-                <button id="start-btn" class="btn-primary">Iniciar Questionário</button>
+                <button type="button" id="start-btn" class="btn-primary">Iniciar Questionário</button>
                 <div class="save-load-info">
                     <p>
-                        <i class="fas fa-save"></i> Suas respostas serão salvas automaticamente no seu navegador.
+                        Suas respostas serão salvas automaticamente no seu navegador.
                         <br>
-                        <i class="fas fa-clock"></i> Tempo estimado: 10-15 minutos (50 perguntas)
+                        Tempo estimado: 10-15 minutos (50 perguntas)
                     </p>
                 </div>
             </div>
@@ -161,7 +160,7 @@
 
         <!-- Container de progresso -->
         <div id="progress-container" class="hidden">
-            <div class="progress-bar">
+            <div class="progress-bar" aria-hidden="true">
                 <div id="progress-fill"></div>
             </div>
             <div class="progress-info">
@@ -184,8 +183,8 @@
             </div>
 
             <div class="navigation-buttons">
-                <button id="prev-btn" class="btn-secondary" disabled>Voltar</button>
-                <button id="next-btn" class="btn-primary">Próxima</button>
+                <button type="button" id="prev-btn" class="btn-secondary" disabled>Voltar</button>
+                <button type="button" id="next-btn" class="btn-primary">Próxima</button>
             </div>
         </section>
 
@@ -196,12 +195,12 @@
 
             <div id="results-overview">
                 <div class="chart-container">
-                    <canvas id="results-chart"></canvas>
+                    <canvas id="results-chart" role="img" aria-label="Gráfico radar com a média de cada área, de 1 a 5. Os mesmos números estão nos resultados detalhados abaixo."></canvas>
                 </div>
 
                 <div class="overall-score">
                     <h3>Pontuação Geral</h3>
-                    <div class="score-meter">
+                    <div class="score-meter" aria-hidden="true">
                         <div id="score-fill"></div>
                     </div>
                     <p id="overall-score-text">Sua pontuação total: <span id="total-score">0</span> de 250 pontos possíveis</p>
@@ -237,8 +236,8 @@
             </div>
 
             <div class="action-buttons">
-                <button id="restart-btn" class="btn-secondary">Refazer Questionário</button>
-                <button id="save-results-btn" class="btn-primary">Salvar Resultados (PDF)</button>
+                <button type="button" id="restart-btn" class="btn-secondary">Refazer Questionário</button>
+                <button type="button" id="save-results-btn" class="btn-primary">Salvar Resultados (PDF)</button>
             </div>
         </section>
     </main>
@@ -254,6 +253,7 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
     <script src="questions.js"></script>
     <script src="recommendations.js"></script>
+    <script src="tema.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

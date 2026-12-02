@@ -592,14 +592,19 @@ document.addEventListener('DOMContentLoaded', function() {
         doc.save('Autoavaliacao_Autossabotagem.pdf');
     }
     
+    // Seta do botão da base científica (gira por CSS conforme aria-expanded)
+    const CHEVRON_SVG = '<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6l5 5 5-5"/></svg>';
+
     // Função para mostrar/esconder detalhes da base científica
     function toggleScienceDetails() {
         if (isScienceDetailsVisible) {
             scienceDetails.classList.add('hidden');
-            toggleScienceBtn.innerHTML = 'Ver base científica detalhada <i class="fas fa-chevron-down"></i>';
+            toggleScienceBtn.innerHTML = 'Ver base científica detalhada ' + CHEVRON_SVG;
+            toggleScienceBtn.setAttribute('aria-expanded', 'false');
         } else {
             scienceDetails.classList.remove('hidden');
-            toggleScienceBtn.innerHTML = 'Ocultar base científica <i class="fas fa-chevron-up"></i>';
+            toggleScienceBtn.innerHTML = 'Ocultar base científica ' + CHEVRON_SVG;
+            toggleScienceBtn.setAttribute('aria-expanded', 'true');
         }
         
         isScienceDetailsVisible = !isScienceDetailsVisible;
