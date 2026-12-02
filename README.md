@@ -1,14 +1,18 @@
-# Questionário de Autoavaliação de Autossabotagem 🚩
+# O que atrapalha os seus planos
+
+<!-- voz-ludoc: cita -->
+Questionário de reflexão em 9 áreas. Até 2026-12-02 se chamava "Autoavaliação de Autossabotagem"; o endereço continua o mesmo.
+<!-- voz-ludoc: fim -->
 
 [![Acesse o Questionário](https://img.shields.io/badge/Acessar-Questionário-4a6fa5)](https://lucasdoreac.github.io/autoavaliacao-autossabotagem/)
 
-Uma ferramenta de reflexão sobre comportamentos, pensamentos e hábitos que podem estar limitando você.
+Uma ferramenta de reflexão sobre o que atrapalha você a começar, manter e terminar o que planeja.
 
 > **O que isto não é:** não é instrumento psicométrico validado, não foi testado quanto a confiabilidade ou validade, e não serve para diagnóstico. As nove áreas, a pontuação e os pontos de corte são organização própria deste projeto. Os temas vêm de construtos estudados pela psicologia, com as fontes citadas abaixo.
 
 ## Sobre o Questionário
 
-Este questionário abrangente ajuda a identificar em que medida você pode estar sabotando a si mesmo em diversas áreas da vida. Autossabotagem ocorre quando nossas ações ou pensamentos minam nosso próprio progresso e sucesso. Frequentemente, é motivada por medos ou crenças internas negativas que nos levam a procrastinar, duvidar de nós mesmos ou adotar hábitos nocivos. Pesquisas mostram que esses comportamentos podem afetar todas as esferas da vida – carreira, relacionamentos, saúde e bem-estar.
+São 50 afirmações em 9 áreas: pensamentos sobre a própria capacidade, rotina, emoções, mudanças, decisões, convívio, tempo, saúde e a forma de avaliar os próprios erros. Cada área mostra o que você marcou e algumas sugestões práticas. O resultado descreve padrões, não diz quem você é.
 
 ### Características:
 
@@ -22,23 +26,28 @@ Este questionário abrangente ajuda a identificar em que medida você pode estar
 
 ## Base Científica
 
-Na literatura, o nome técnico do que chamamos de autossabotagem é **autoimpedimento** (*self-handicapping*): criar antecipadamente um obstáculo que permita atribuir um eventual fracasso a ele, e não à própria capacidade. O conceito foi descrito por **Berglas e Jones (1978)**, e há escalas de traço para medi-lo, como a de Rhodewalt (1990).
+<!-- voz-ludoc: cita -->
+Na literatura, o nome técnico mais próximo do termo popular "autossabotagem" é **autoimpedimento** (*self-handicapping*): criar antecipadamente um obstáculo que permita atribuir um eventual fracasso a ele, e não à própria capacidade. O conceito foi descrito por **Berglas e Jones (1978)**, e há escalas de traço para medi-lo, como a de Rhodewalt (1990).
+<!-- voz-ludoc: fim -->
 
 Cada seção parte de um construto estudado — o que **não** significa que este questionário seja uma versão validada desses instrumentos:
 
 ### Áreas Avaliadas
 
-1. **Mentalidade e Crenças Limitantes**:
-   Crenças internas têm grande impacto. Crenças limitantes (como "não sou capaz disso") podem paralisar nosso progresso, tornando-se profecias que barram nossos sonhos. Afirmativas inspiradas no conceito de mindset de Carol Dweck e em terapias cognitivas que identificam pensamentos autoderrotistas.
+1. **Pensamentos sobre a própria capacidade**:
+   Pensamentos como "não sou capaz disso" influenciam o que a pessoa tenta e o que evita tentar.
+<!-- voz-ludoc: cita -->
+   Afirmativas inspiradas no conceito de *mindset* de Carol Dweck (base contestada, ver Fontes) e em terapias cognitivas que identificam pensamentos autoderrotistas.
+<!-- voz-ludoc: fim -->
 
 2. **Hábitos e Autodisciplina**:
    A consistência em hábitos positivos e o autocontrole predizem fortemente o sucesso. Estudos indicam que pessoas com alta autodisciplina (traço de consciência/conscienciosidade) tendem a ter desempenho acadêmico e financeiro melhor e a viver de forma mais saudável.
 
-3. **Inteligência Emocional e Resiliência**:
+3. **Emoções e recuperação depois de um problema**:
    A capacidade de reconhecer e gerenciar emoções, bem como de se recuperar de fracassos, é crucial. Quem possui inteligência emocional elevada costuma ter menos comportamentos autodestrutivos e maior sucesso no trabalho.
 
-4. **Capacidade de Adaptação e Aprendizado Contínuo**:
-   Em um mundo em constante mudança, flexibilidade cognitiva e aprendizado ao longo da vida são diferenciais. A disposição para sair da zona de conforto e buscar conhecimento contínuo está associada a crescimento na carreira.
+4. **Mudanças e aprendizado**:
+   Flexibilidade diante de mudanças e aprendizado ao longo da vida. Tentar coisas novas e continuar aprendendo está associado a crescimento na carreira.
 
 5. **Tomada de Decisão e Resolução de Problemas**:
    Decisões eficazes e solução proativa de problemas evitam consequências negativas. Pessoas com maior competência decisória relatam menos eventos de vida negativos ligados a más decisões.
@@ -47,12 +56,12 @@ Cada seção parte de um construto estudado — o que **não** significa que est
    Nossas conexões sociais influenciam oportunidades e bem-estar. Habilidades sociais desenvolvidas desde cedo estão ligadas a vidas adultas mais saudáveis e bem-sucedidas.
 
 7. **Gestão do Tempo e Produtividade**:
-   O mau gerenciamento do tempo é uma forma comum de autossabotagem. Uma meta-análise confirma que boa gestão do tempo está moderadamente ligada a melhor desempenho no trabalho, notas acadêmicas mais altas e maior bem-estar.
+   Dificuldade de começar e terminar tarefas no prazo. Uma meta-análise confirma que boa gestão do tempo está moderadamente ligada a melhor desempenho no trabalho, notas acadêmicas mais altas e maior bem-estar.
 
 8. **Saúde Física e Bem-Estar**:
    Negligenciar a saúde é "dar um tiro no pé" a longo prazo. Atividade física regular, por exemplo, melhora a cognição, o humor e reduz ansiedade, aumentando sua energia para perseguir objetivos.
 
-9. **Consciência e Ilusão**:
+9. **Como você avalia os próprios erros**:
    Esta seção examina seu nível de autoconsciência e possíveis viéses cognitivos. Tendências mentais como negar erros ou se iludir podem atrapalhar decisões e crescimento.
 
 ## Como Usar
@@ -62,7 +71,7 @@ Cada seção parte de um construto estudado — o que **não** significa que est
 3. **Seja honesto**: Responda conforme você realmente age ou pensa, não como gostaria de ser.
 4. **Salve seu progresso**: Suas respostas são salvas automaticamente no seu navegador.
 5. **Veja seus resultados**: Ao final, você receberá:
-   - Pontuação geral de autossabotagem
+   - Pontuação geral
    - Análise detalhada por categoria
    - Gráfico radar visual de suas pontuações
    - Recomendações personalizadas para as áreas mais problemáticas
@@ -71,9 +80,7 @@ Cada seção parte de um construto estudado — o que **não** significa que est
 ## Interpretação dos Resultados
 
 ### Pontuação Geral
-- **Baixa autossabotagem** (50-100 pontos): Você demonstra poucos comportamentos de autossabotagem. Continue cultivando hábitos e mentalidades positivas.
-- **Média autossabotagem** (101-175 pontos): Você exibe alguns padrões de autossabotagem que podem estar limitando seu potencial em áreas específicas.
-- **Alta autossabotagem** (176-250 pontos): Seus padrões de autossabotagem estão seriamente comprometendo suas chances de sucesso. Considere buscar ajuda profissional.
+A pontuação vai de 50 a 250. Quanto mais alta, mais das dificuldades descritas você marcou. A página mostra um texto para cada faixa (até 75, até 125, até 175 e acima de 175). Os pontos de corte são organização própria deste projeto, não de uma escala publicada.
 
 ### Pontuações por Categoria
 Cada categoria tem sua própria interpretação baseada na pontuação, identificando áreas de força e oportunidades de melhoria.
@@ -81,7 +88,7 @@ Cada categoria tem sua própria interpretação baseada na pontuação, identifi
 ## Próximos Passos
 
 Após receber seus resultados:
-1. Foque nas áreas com pontuação mais alta (maior autossabotagem)
+1. Comece por uma das áreas com pontuação mais alta
 2. Implemente as recomendações personalizadas
 3. Considere buscar literatura específica para áreas problemáticas
 4. Defina pequenas metas verificáveis para mudar comportamentos
@@ -102,12 +109,14 @@ Este questionário respeita sua privacidade:
 
 ## Considerações Importantes
 
-Este questionário é uma ferramenta de autoconscientização, não um instrumento de diagnóstico clínico. Se você identificar padrões significativos de autossabotagem, considere buscar orientação profissional de um psicólogo, coach ou outro especialista qualificado.
+Este questionário é uma ferramenta de autoconscientização, não um instrumento de diagnóstico clínico. Se os padrões que você marcou pesam no seu dia a dia, considere conversar com um profissional de saúde mental.
 
 ---
 
 Criado para ajudar pessoas a olhar para os próprios padrões. Ferramenta de reflexão, não diagnóstico — se algo aqui ressoar de forma dolorosa, procure um profissional de saúde mental.
 ## Fontes
+
+<!-- voz-ludoc: cita -->
 
 - Berglas, S., & Jones, E. E. (1978). Drug choice as a self-handicapping strategy in response to noncontingent success. *Journal of Personality and Social Psychology*. [PubMed](https://pubmed.ncbi.nlm.nih.gov/650387/)
 - Clance, P. R., & Imes, S. A. (1978). The impostor phenomenon in high achieving women: dynamics and therapeutic intervention. *Psychotherapy: Theory, Research & Practice*.
@@ -118,3 +127,5 @@ Criado para ajudar pessoas a olhar para os próprios padrões. Ferramenta de ref
 - Tipton, E., Bryan, C., Murray, J., McDaniel, M., Schneider, B., & Yeager, D. S. (2023). Comentário crítico a Macnamara & Burgoyne (2023) e Burnette et al. (2023). *Psychological Bulletin*. [PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC10495100/)
 
 **Sobre o mindset de crescimento:** é a base mais contestada deste questionário. Sisk et al. (2018) encontraram correlação de ~0,10 com desempenho (perto de 1% da variação), e Macnamara & Burgoyne (2023) concluíram que os efeitos aparentes se devem em boa parte a falhas de desenho e viés de publicação. O debate segue aberto: Tipton et al. (2023) contestam essa leitura e sustentam que, com métodos melhores de heterogeneidade, aparece efeito real em grupos específicos, como estudantes em situação de risco.
+
+<!-- voz-ludoc: fim -->

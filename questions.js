@@ -1,16 +1,16 @@
 // Definição das categorias
 const categories = [
     {
-        id: 'mindset',
-        name: 'Mentalidade e Crenças Limitantes',
+        id: 'pensamentos',
+        name: 'Pensamentos sobre a própria capacidade',
         description: 'Como seus pensamentos e crenças afetam suas ações',
         color: '#4a6fa5',
         maxScore: 30, // 6 perguntas * 5 pontos máximos
         lowThreshold: 13,
         highThreshold: 23,
         interpretation: {
-            low: 'Você demonstra uma mentalidade positiva, com poucas crenças limitantes. Isso é um grande diferencial para seu sucesso.',
-            medium: 'Você tem algumas crenças limitantes que ocasionalmente podem estar impedindo seu progresso.',
+            low: 'Você marcou poucas dúvidas sobre a própria capacidade nas situações descritas.',
+            medium: 'Você marcou algumas dúvidas sobre a própria capacidade que, às vezes, fazem você deixar de tentar algo.',
             high: 'Você marcou forte presença de crenças duras sobre si mesmo. Vale saber: crença assim raramente nasce sozinha — costuma ser aprendida, em geral por repetição de cobrança. Esta é uma área que se beneficia muito de acompanhamento profissional.'
         }
     },
@@ -30,21 +30,21 @@ const categories = [
     },
     {
         id: 'emotional',
-        name: 'Inteligência Emocional e Resiliência',
+        name: 'Emoções e recuperação depois de um problema',
         description: 'Como você gerencia emoções e se recupera de desafios',
         color: '#ffc107',
         maxScore: 30, // 6 perguntas * 5 pontos máximos
         lowThreshold: 13,
         highThreshold: 23,
         interpretation: {
-            low: 'Você demonstra boa inteligência emocional e resiliência, o que te ajuda a lidar bem com desafios e contratempos.',
+            low: 'Você marcou pouca dificuldade para lidar com emoções fortes e voltar à rotina depois de um problema.',
             medium: 'Você tem algumas dificuldades para gerenciar emoções ou se recuperar de fracassos, o que pode estar limitando seu progresso em situações desafiadoras.',
             high: 'Você relata muita dificuldade em regular emoções e se recuperar de contratempos. Isso pesa — e também aparece com frequência em quadros de exaustão prolongada e em pessoas neurodivergentes. Não é fragilidade de caráter.'
         }
     },
     {
         id: 'adaptability',
-        name: 'Capacidade de Adaptação e Aprendizado Contínuo',
+        name: 'Mudanças e aprendizado',
         description: 'Como você lida com mudanças e busca novos conhecimentos',
         color: '#28a745',
         maxScore: 25, // 5 perguntas * 5 pontos máximos
@@ -114,7 +114,7 @@ const categories = [
     },
     {
         id: 'awareness',
-        name: 'Consciência e Ilusão',
+        name: 'Como você avalia os próprios erros',
         description: 'Como você enxerga a si mesmo e a realidade',
         color: '#6c757d',
         maxScore: 25, // 5 perguntas * 5 pontos máximos
@@ -130,35 +130,35 @@ const categories = [
 
 // Definição de todas as perguntas
 const questions = [
-    // 1. Mentalidade e Crenças Limitantes
+    // 1. Pensamentos sobre a própria capacidade
     {
         id: 1,
-        category: 'mindset',
+        category: 'pensamentos',
         text: 'Eu duvido de mim mesmo(a): Acredito intimamente que não sou bom o bastante para alcançar sucesso significativo.'
     },
     {
         id: 2,
-        category: 'mindset',
+        category: 'pensamentos',
         text: 'Medo do fracasso: Antes mesmo de tentar algo novo, já imagino que vou fracassar e isso muitas vezes me impede de agir.'
     },
     {
         id: 3,
-        category: 'mindset',
-        text: 'Mindset fixo: Penso que minhas capacidades (inteligência, talentos) são fixas e não há muito o que eu possa fazer para melhorá-las.'
+        category: 'pensamentos',
+        text: 'Capacidade vista como fixa: Penso que minhas capacidades (inteligência, talentos) são fixas e não há muito o que eu possa fazer para melhorá-las.'
     },
     {
         id: 4,
-        category: 'mindset',
-        text: 'Síndrome do impostor: Sinto que não mereço minhas conquistas ou coisas boas, atribuindo meu sucesso à sorte ou engano dos outros.'
+        category: 'pensamentos',
+        text: 'Sensação de não merecer: Sinto que não mereço minhas conquistas ou coisas boas, atribuindo meu sucesso à sorte ou engano dos outros.'
     },
     {
         id: 5,
-        category: 'mindset',
+        category: 'pensamentos',
         text: 'Foco no negativo: Diante de um desafio, minha primeira reação mental é listar motivos pelos quais pode dar errado, em vez de oportunidades de dar certo.'
     },
     {
         id: 6,
-        category: 'mindset',
+        category: 'pensamentos',
         text: 'Metas baixas por autolimitação: Evito definir metas muito altas ou ambiciosas porque, no fundo, duvido da minha capacidade de alcançá-las.'
     },
 
@@ -194,7 +194,7 @@ const questions = [
         text: 'Inconsistência em objetivos pessoais: Tenho dificuldade em me manter consistente em atividades que sei que me fariam progredir (ex: exercícios, curso, plano de negócio), acabando por sabotá-las com desculpas ou adiamentos.'
     },
 
-    // 3. Inteligência Emocional e Resiliência
+    // 3. Emoções e recuperação depois de um problema
     {
         id: 13,
         category: 'emotional',
@@ -213,7 +213,7 @@ const questions = [
     {
         id: 16,
         category: 'emotional',
-        text: 'Baixa resiliência: Diante de um obstáculo ou derrota, demoro muito para me recompor – é difícil "dar a volta por cima" e seguir em frente rapidamente.'
+        text: 'Recuperação lenta: Diante de um obstáculo ou derrota, demoro muito para me recompor – é difícil "dar a volta por cima" e seguir em frente rapidamente.'
     },
     {
         id: 17,
@@ -226,11 +226,11 @@ const questions = [
         text: 'Estresse mal gerenciado: Em situações estressantes, acabo perdendo a calma facilmente ou me desesperando, em vez de manter o foco na solução ou pedir ajuda.'
     },
 
-    // 4. Capacidade de Adaptação e Aprendizado Contínuo
+    // 4. Mudanças e aprendizado
     {
         id: 19,
         category: 'adaptability',
-        text: 'Apego à zona de conforto: Evito sair da minha zona de conforto, mesmo sabendo que isso me impede de crescer ou aproveitar oportunidades novas.'
+        text: 'Evitar o desconhecido: Evito situações novas ou pouco conhecidas, mesmo sabendo que isso me impede de crescer ou aproveitar oportunidades novas.'
     },
     {
         id: 20,

@@ -1,15 +1,15 @@
 // Recomendações específicas para cada categoria
 const recommendations = {
-    // Mentalidade e Crenças Limitantes
-    mindset: [
+    // Pensamentos sobre a própria capacidade
+    pensamentos: [
         "Pratique o registro diário de pensamentos negativos e sua contestação com evidências contrárias (técnica da TCC).",
-        "Adote afirmações positivas realistas baseadas em suas conquistas reais, mesmo que pequenas.",
-        "Leia livros sobre mentalidade de crescimento, como 'Mindset: A Nova Psicologia do Sucesso' de Carol Dweck.",
-        "Comece um 'diário de sucessos' onde você registra todas suas conquistas, por menores que sejam.",
-        "Faça um exercício de visualização diário onde você se imagina tendo sucesso em seus objetivos.",
+        "Anote, ao fim da semana, uma coisa que você terminou, mesmo pequena. A lista serve de evidência quando a dúvida aparecer.",
+        "Quando pensar \"eu não consigo\", escreva o que já tentou e o que faltou (tempo, informação, ajuda). Isso separa falta de recurso de falta de capacidade.",
+        "Divida uma meta grande em um primeiro passo que caiba em 15 minutos.",
+        "Antes de desistir de algo, pergunte a uma pessoa de confiança como ela vê a sua chance de conseguir.",
         "Preste atenção ao seu diálogo interno e substitua frases como 'Eu não posso' por 'Eu ainda não aprendi como'.",
-        "Assista palestras ou leia sobre a Síndrome do Impostor e como superá-la.",
-        "Estabeleça metas ligeiramente acima do seu nível de conforto para começar a expandir suas crenças sobre o que é possível."
+        "Se a sensação de não merecer o que conquistou for frequente, leia sobre o fenômeno do impostor (Clance e Imes, 1978) e converse com um profissional de saúde mental.",
+        "Escolha uma meta um pouco maior que a última que você cumpriu, e não muito maior."
     ],
     
     // Hábitos e Autodisciplina
@@ -24,7 +24,7 @@ const recommendations = {
         "Utilize aplicativos de controle de hábitos que ajudam a monitorar seu progresso e manter consistência."
     ],
     
-    // Inteligência Emocional e Resiliência
+    // Emoções e recuperação depois de um problema
     emotional: [
         "Pratique mindfulness ou meditação diariamente para aumentar sua consciência emocional (aplicativos como Calm ou Headspace podem ajudar).",
         "Mantenha um diário emocional onde você identifica suas emoções e os gatilhos que as provocam.",
@@ -33,10 +33,10 @@ const recommendations = {
         "Estabeleça uma rotina de 'pausa reflexiva' antes de reagir a situações emocionalmente carregadas.",
         "Pratique reenquadrar fracassos como oportunidades de aprendizado, listando pelo menos 3 lições de cada experiência negativa.",
         "Busque exemplos de pessoas que superaram obstáculos semelhantes para inspiração.",
-        "Desenvolva um 'mantra de resiliência' personalizado para repetir durante momentos desafiadores."
+        "Combine com alguém de confiança um aviso simples (uma palavra ou mensagem) para pedir apoio quando a situação apertar."
     ],
     
-    // Capacidade de Adaptação e Aprendizado Contínuo
+    // Mudanças e aprendizado
     adaptability: [
         "Desafie-se a fazer algo novo ou diferente semanalmente, mesmo que pequeno.",
         "Pratique a técnica de 'desapego experimental' - tente fazer as coisas de maneira diferente por uma semana sem julgamentos.",
@@ -96,7 +96,7 @@ const recommendations = {
         "Crie um sistema de 'gatilhos ambientais' para hábitos saudáveis (ex: garrafa de água visível, tênis ao lado da cama)."
     ],
     
-    // Consciência e Ilusão
+    // Como você avalia os próprios erros
     awareness: [
         "Pratique a técnica do 'advogado do diabo', questionando deliberadamente suas próprias suposições e crenças.",
         "Mantenha um 'diário de vieses', registrando momentos em que você percebe que pode estar sendo influenciado por vieses cognitivos.",
